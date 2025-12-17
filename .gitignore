@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+pip-selfcheck.json
+
+# Downloaded files
+profile_pic_downloaded.jpg
+
+# OS generated files
+.DS_Store
+Thumbs.db
